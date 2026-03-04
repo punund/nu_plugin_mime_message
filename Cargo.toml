@@ -12,3 +12,9 @@ categories = ["command-line-utilities"]
 mail-parser = "0.11.2"
 nu-plugin = "0.111.0"
 nu-protocol = "0.111.0"
+
+[profile.release]
+opt-level = "z"     # Optimize for size
+lto = true          # Enable Link Time Optimization
+codegen-units = 1   # Better optimization, slower build
+panic = "abort"     # Reduces binary size by removing stack unwinding
