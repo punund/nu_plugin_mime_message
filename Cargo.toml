@@ -1,0 +1,12 @@
+[package]
+name = "nu_plugin_mime_message"
+version = "0.1.0+0.111.0"
+edition = "2024"
+description = "A Nushell plugin for parsing multipart MIME messages (.eml files)"
+repository = "https://github.com/punund/nu_plugin_mime_message"
+license = "MIT"
+
+[dependencies]
+mail-parser = "0.11.2"
+nu-plugin = "0.111.0"
+nu-protocol = "0.111.0"
