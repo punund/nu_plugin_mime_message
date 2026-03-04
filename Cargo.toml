@@ -5,6 +5,8 @@ edition = "2024"
 description = "A Nushell plugin for parsing MIME messages and mail streams"
 repository = "https://github.com/punund/nu_plugin_mime_message"
 license = "MIT"
+keywords = ["nushell", "plugin"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 mail-parser = "0.11.2"
