@@ -24,7 +24,7 @@ impl SimplePluginCommand for MimePartCommand {
     }
 
     fn description(&self) -> &str {
-        "Parse a multipart MIME message from a file, string, or binary data."
+        "Parse a MIME message or mail stream from a file, string, or binary data."
     }
 
     fn signature(&self) -> Signature {
